@@ -28,7 +28,7 @@ Ref - https://developers.facebook.com/docs/places/web/search
 https://developers.facebook.com/docs/graph-api/reference/place-information/
 
 
-# Final Notes - 
+# Final Notes
 Here are some more API references we might need
 https://developers.facebook.com/docs/graph-api/reference/friend-list/ 
 https://developers.facebook.com/docs/graph-api/reference/event/ - Represents a facebook Event
